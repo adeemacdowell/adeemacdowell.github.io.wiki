@@ -3,7 +3,7 @@ pip install awscli
 aws --version
 
 
-# #get the credentials from live server 
+## get the credentials from live server 
 
 vim .aws/config 
 
@@ -14,7 +14,7 @@ aws_secret_access_key = fUu/cQV9s/D9LCiwlVy6871UR7suqTLPHM1lFnyr
 aws_access_key_id = AKIATIBMAAANY4PFW7UP
 
 
-# #configure your local instance 
+## configure your local instance 
 
 aws configure 
 
@@ -27,12 +27,12 @@ region: XXX
 output format: table
 
 
-# #test setup 
+## test setup 
 
 aws help
 
 
-# #access an S3 folder
+## access an S3 folder
 
 aws s3 ls s3://knaps.sandbox/media/ 
 
@@ -45,7 +45,7 @@ aws s3 rm s3://knaps.sandbox/media/ --recursive --exclude "*" --include "*defaul
 
 "*default_footer.png" aws s3 ls s3://knaps.sandbox/media/ --recursive
 
-# #authweb
+## authweb
 
 ssh -i C:/Users/L380/OneDrive/_AUTHWEB/aws-cli/bismila1.pem ubuntu@34.235.6.43 
 
@@ -60,7 +60,7 @@ region: us-east-1
 output format: text
 
 
-# #test using 
+## test using 
 
 $aws ec2 describe-regions 
 
