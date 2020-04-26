@@ -42,7 +42,8 @@ aws s3 cp s3://knaps.sandbox/media/SMGB/tickets/uploads s3://knaps.sandbox/media
 
 
 aws s3 rm s3://knaps.sandbox/media/ --recursive --exclude "*" --include "*default_header.jpg" --include 
-"*default_footer.png" aws s3 ls s3://knaps.sandbox/media/ --recursive
+"*default_footer.png" 
+aws s3 ls s3://knaps.sandbox/media/ --recursive
 
 ## authweb
 
