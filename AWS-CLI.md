@@ -9,9 +9,9 @@ vim .aws/config
 
 region = ap-south-1 
 
-aws_secret_access_key = fUu/cQV9s/D9LCiwlVy6871UR7suqTLPHM1lFnyr 
+aws_secret_access_key = xxx
 
-aws_access_key_id = AKIATIBMAAANY4PFW7UP
+aws_access_key_id = xxx
 
 
 ## configure your local instance 
