@@ -1,7 +1,9 @@
 pip install awscli 
+
 aws --version
 
 #get the credentials from live server 
+
 vim .aws/config 
 region = ap-south-1 
 aws_secret_access_key = fUu/cQV9s/D9LCiwlVy6871UR7suqTLPHM1lFnyr 
