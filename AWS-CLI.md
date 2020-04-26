@@ -2,6 +2,8 @@ pip install awscli
 
 aws --version
 
+use --dryrun to test things
+
 
 ## get the credentials from live server 
 
