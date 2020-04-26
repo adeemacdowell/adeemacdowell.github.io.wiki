@@ -22,7 +22,9 @@ aws s3 ls s3://knaps.sandbox/media/
 aws s3 ls s3://knaps.sandbox/media/SMGB/tickets/uploads --recursive 
 aws s3 cp s3://knaps.sandbox/media/SMGB/tickets/uploads s3://knaps.sandbox/media/SMGB/tickets/uploads2
 
-aws s3 rm s3://knaps.sandbox/media/ --recursive --exclude "*" --include "*default_header.jpg" --include "*default_footer.png" aws s3 ls s3://knaps.sandbox/media/ --recursive
+aws s3 rm s3://knaps.sandbox/media/ --recursive --exclude "*" --include "*default_header.jpg" --include 
+
+"*default_footer.png" aws s3 ls s3://knaps.sandbox/media/ --recursive
 
 #authweb
 ssh -i C:/Users/L380/OneDrive/_AUTHWEB/aws-cli/bismila1.pem ubuntu@34.235.6.43 
