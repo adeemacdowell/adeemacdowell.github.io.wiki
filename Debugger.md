@@ -22,3 +22,9 @@ Settings > Tools > Python Integrated Tools > Testing > Default test runner > pyt
 Settings > Languages > Django > Do Not use django test runner > TRUE
 
 Settings > Languages > Django > Settings > config/settings/local.py
+
+---
+
+## Debug expression 
+
+alt F8 then add expression list(nameofqueryset)
