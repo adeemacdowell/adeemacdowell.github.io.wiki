@@ -7,3 +7,5 @@ py.test --cov=knaps.purchasing.sales.views
 pytest -q C:\Dev\knaps\knaps\purchasing\sales\tests\views --cov=knaps.purchasing.sales.views
 
 pytest -q C:\Dev\knaps\knaps\purchasing\sales\tests\views --cov=knaps.purchasing.sales.views --cov-report=html
+
+--durations=3 # gives you the 3 slowest tests
