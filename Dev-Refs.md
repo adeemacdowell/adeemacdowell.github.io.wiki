@@ -1,4 +1,4 @@
-            `import json
+            import json
             def pp_json(json_thing, sort=True, indents=4):
                 if type(json_thing) is str:
                     print(json.dumps(json.loads(json_thing), sort_keys=sort, indent=indents))
@@ -6,5 +6,5 @@
                     print(json.dumps(json_thing, sort_keys=sort, indent=indents))
                 return None
 
-            pp_json(xxx)`
+            pp_json(xxx)
 
