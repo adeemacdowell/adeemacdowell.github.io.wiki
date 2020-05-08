@@ -63,9 +63,8 @@ If statements (ternary statements):
 
 If statements using classes, where strike is a class:
 
-'<tr ng-repeat="line in lines" ng-class="{'strike': line.amount==0}">
+`<tr ng-repeat="line in lines" ng-class="{'strike': line.amount==0}">
     <td>
         <span>[[line.xxx]]</span>
     </td>
-</tr>
-'
+</tr>`
