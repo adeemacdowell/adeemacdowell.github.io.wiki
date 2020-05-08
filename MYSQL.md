@@ -1,7 +1,5 @@
 ## Commands
 
-N0F0r3!gnK3y$
-
 mysqldump -uroot -pN0F0r3!gnK3y$ knaps > knapslocalwithnewmigrations.sql
 
 mysqldump -uroot -pN0F0r3!gnK3y$ authweb > ../authweb.sql
