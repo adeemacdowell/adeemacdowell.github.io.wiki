@@ -11,3 +11,5 @@ pytest -q C:\Dev\knaps\knaps\purchasing\sales\tests\views --cov=knaps.purchasing
 --durations=3 # gives you the 3 slowest tests
 
 pytest -k "notes" # filters all tests by "notes"
+
+pytest -x # stop after first failure
