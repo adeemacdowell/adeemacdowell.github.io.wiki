@@ -1,3 +1,5 @@
+ Adam Parkin - [https://www.youtube.com/channel/UCRjnjPqSWVn2e0EQxQlZEzw/videos](https://www.youtube.com/channel/UCRjnjPqSWVn2e0EQxQlZEzw/videos)
+
 ## pytest coverage
 
 py.test --cov=knaps.stock
