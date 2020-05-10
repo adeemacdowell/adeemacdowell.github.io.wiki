@@ -18,6 +18,9 @@ pytest -x # stop after first failure
 
 --ff,--failed-first- to run the failures first and then the rest of the tests.
 
+### approx
 >>> from pytest import approx
+
 >>>0.1 + 0.2 == approx(0.3)
+
 True
