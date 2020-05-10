@@ -14,10 +14,10 @@ pytest -q C:\Dev\knaps\knaps\purchasing\sales\tests\views --cov=knaps.purchasing
 
 pytest -k "notes" # filters all tests by "notes"
 
->>> from pytest import approx
->>>0.1 + 0.2 == approx(0.3)
-True
-
 pytest -x # stop after first failure
 
 --ff,--failed-first- to run the failures first and then the rest of the tests.
+
+>>> from pytest import approx
+>>>0.1 + 0.2 == approx(0.3)
+True
