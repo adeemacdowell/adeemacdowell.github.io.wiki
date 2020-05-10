@@ -15,3 +15,5 @@ pytest -q C:\Dev\knaps\knaps\purchasing\sales\tests\views --cov=knaps.purchasing
 pytest -k "notes" # filters all tests by "notes"
 
 pytest -x # stop after first failure
+
+--ff,--failed-first- to run the failures first and then the rest of the tests.
