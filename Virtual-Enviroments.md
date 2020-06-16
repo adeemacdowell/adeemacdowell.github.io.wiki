@@ -25,7 +25,7 @@ pyenv global 3.7.2
 pyenv versions (see the * next to the new one)
 
 
-## commands
+## Commands
 
 pyenv versions (show all versions of python available)
 
