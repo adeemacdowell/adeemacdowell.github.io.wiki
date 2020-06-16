@@ -11,17 +11,23 @@ curl https://pyenv.run | bash
 echo $PATH (see the path)
 ### Load pyenv automatically by adding the following to ~/.bashrc:
 export PATH="/home/adee/.pyenv/bin:$PATH"
+
 eval "$(pyenv init -)"
+
 eval "$(pyenv virtualenv-init -)"
+
 ### open and close terminal
 echo $PATH (see pyenv at start of path)
 ### see versions
 pyenv versions (lists the system version)
 ### install another version
 pyenv install 3.7.2
+
 pyenv versions (see 2nd ver listed)
+
 ### make the new ver the system ver
 pyenv global 3.7.2
+
 pyenv versions (see the * next to the new one)
 
 
