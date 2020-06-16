@@ -9,8 +9,7 @@ sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev li
 curl https://pyenv.run | bash
 ### add to PATH
 echo $PATH (see the path)
-### Load pyenv automatically by adding
-### the following to ~/.bashrc:
+### Load pyenv automatically by adding the following to ~/.bashrc:
 export PATH="/home/adee/.pyenv/bin:$PATH"
 eval "$(pyenv init -)"
 eval "$(pyenv virtualenv-init -)"
