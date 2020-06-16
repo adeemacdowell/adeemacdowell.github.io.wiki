@@ -126,3 +126,23 @@ whence
 
 which
 
+## Pyenv and pycharm
+
+### pyenv
+
+mkdir knaps
+
+pyenv virtualenv 3.7.5 knaps
+
+cd knaps
+
+pyenv local knaps
+
+### In pycharm go to project interperator
+
+New -> WSL
+
+Add path
+
+/home/adee/.pyenv/versions/knaps/bin/python
+
