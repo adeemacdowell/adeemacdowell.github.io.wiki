@@ -1,4 +1,4 @@
-# factory boy
+
 
 user = UserFactory.build()
 
@@ -30,12 +30,12 @@ slug = factory.LazyAttribute(lambda o: o.name)  # o is the object being construc
 
 ## params example
 `class ContactTypeFactory(DjangoModelFactory):`
-    `class Meta:`
-        `model = 'contacts.ContactType'`
-        `django_get_or_create = ('code',)`
+`    class Meta:`
+`        model = 'contacts.ContactType'`
+`        django_get_or_create = ('code',)`
 
-    `store = factory.SubFactory(StoreFactory)`
-    `code = factory.LazyAttribute(lambda o: o.kwargs.get('type', 'cust'))`
+`    store = factory.SubFactory(StoreFactory)`
+`    code = factory.LazyAttribute(lambda o: o.kwargs.get('type', 'cust'))`
 
-    `class Params:`
-        `kwargs = {}`
+`    class Params:`
+`        kwargs = {}`
