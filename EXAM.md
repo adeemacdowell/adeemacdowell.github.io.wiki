@@ -27,3 +27,7 @@ class SentryMiddleware(MiddlewareMixin):
             user = get_sentry_user(request)
             scope.user = user
             scope.set_tag('knaps_version', settings.VERSION_NAME)
+
+# Admin
+
+https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Authentication
