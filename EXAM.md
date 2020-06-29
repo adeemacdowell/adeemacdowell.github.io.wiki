@@ -18,9 +18,10 @@ https://www.w3schools.com/python/python_regex.asp
 `]`
 
 ## eg
+
 class SentryMiddleware(MiddlewareMixin):
+
     def process_request(self, request):
-        from knaps.util.helpers import get_sentry_user
 
         with configure_scope() as scope:
             user = get_sentry_user(request)
