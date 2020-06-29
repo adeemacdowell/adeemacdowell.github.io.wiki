@@ -13,15 +13,15 @@ https://www.w3schools.com/python/python_regex.asp
 
 # Middleware
 
-MIDDLEWARE = [
-    'knaps.util.middleware.SentryMiddleware',
-]
+`MIDDLEWARE = [`
+    `'knaps.util.middleware.SentryMiddleware',`
+`]`
 
-class SentryMiddleware(MiddlewareMixin):
-    def process_request(self, request):
-        from knaps.util.helpers import get_sentry_user
+`class SentryMiddleware(MiddlewareMixin):`
+    `def process_request(self, request):`
+        `from knaps.util.helpers import get_sentry_user`
 
-        with configure_scope() as scope:
-            user = get_sentry_user(request)
-            scope.user = user
-            scope.set_tag('knaps_version', settings.VERSION_NAME)
+        `with configure_scope() as scope:`
+            `user = get_sentry_user(request)`
+            `scope.user = user`
+            `scope.set_tag('knaps_version', settings.VERSION_NAME)`
