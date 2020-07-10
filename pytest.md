@@ -2,6 +2,8 @@
 
 ## pytest coverage
 
+pytest -s -q -x --failed-first
+
 py.test --cov=knaps.stock
 
 py.test --cov=knaps.purchasing.sales.views
