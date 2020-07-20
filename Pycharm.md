@@ -12,5 +12,9 @@ opt
 PYTHONUNBUFFERED=1;DJANGO_SETTINGS_MODULE=config.settings.production
 
 -----------------------------------------------------------------------
+
 pip install -u r requirements_dev.txt
+
 -----------------------------------------------------------------------
+
+CTRL ALT O removes unused imports
