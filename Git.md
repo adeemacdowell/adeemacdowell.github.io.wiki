@@ -22,4 +22,30 @@ Where 2 is the number of commits you want to squash
 
 Change <pick> to <squash>
 
+-----------------------------
+
+MANUALLY RESOLVE MERGE CONFLICTS
+
+1. $ git pull origin <destination_branch>
+
+2. See the list of conflicts
+
+	CONFLICT (content): Merge conflict in knaps/tickets/templates/tickets/upload-ticket-image-upload.html
+
+	CONFLICT (content): Merge conflict in knaps/tickets/templates/tickets/printouts/shelve-ticket-page.html
+
+	CONFLICT (content): Merge conflict in knaps/tickets/models.py
+
+3. In pycharm navigate to the files
+
+4. Do search for >>>
+
+5. Remove the conflicts
+
+6. git add -u
+
+7. git commit -m 'this is my msg'
+
+8. Using pycharm do a force push
+
 
