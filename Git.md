@@ -48,4 +48,13 @@ MANUALLY RESOLVE MERGE CONFLICTS
 
 8. Using pycharm do a force push
 
+------------------------
+
+DELETE all branches == git branch | grep -v "develop" | xargs git branch -D
+
+DELETE all untracked files == git clean -df
+
+git prune
+
+
 
