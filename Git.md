@@ -14,4 +14,12 @@ git config remote.origin.url https://adeemacdowell:xxxxxxxxx@bitbucket.org/birit
 
 git config credential.helper store
 
+----------------------------------
+
+git rebase -i HEAD~5
+
+Where 2 is the number of commits you want to squash
+
+Change <pick> to <squash>
+
 
