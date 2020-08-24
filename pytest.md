@@ -103,3 +103,6 @@ pytest --resultlog=path
 
 --lf last failed
 
+### ----------mysql tests-----------------
+
+pytest -q --ds=config.settings.test_with_mysql
