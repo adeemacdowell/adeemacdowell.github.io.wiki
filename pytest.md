@@ -105,4 +105,4 @@ pytest --resultlog=path
 
 ### ----------mysql tests-----------------
 
-pytest -q --ds=config.settings.test_with_mysql
+pytest -q --failed-first --ds=config.settings.test_with_mysql
