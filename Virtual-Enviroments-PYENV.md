@@ -47,12 +47,17 @@ pyenv global 3.6.8 (set the system python)
 
 pyenv local x.x.x (set a python ver for a particular folder)
 
-
 pyenv shell 3.8-dev (what ver to use in the shell)
 
 pyenv virtualenv <python_version> <environment_name> (creates a venv)
 
 pyenv local <environment_name> (switches to venv)
+
+pyenv local system (exit a venv)
+
+python --version (get py version of venv)
+
+------------------------
 
 --version
 
