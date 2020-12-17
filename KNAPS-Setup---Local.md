@@ -68,7 +68,7 @@ Python interperator: 3.7.5
 
 Working dir: set it to project root
 
-##Set Mysql in Pycharm
+## Set Mysql in Pycharm
 
 Usual setup
 
