@@ -22,6 +22,8 @@ sudo apt-get update
 
 sudo apt-get install mysql-server
 
+pip install mysqlclient
+
 ### Set The Password
 
 sudo mysql_secure_installation
