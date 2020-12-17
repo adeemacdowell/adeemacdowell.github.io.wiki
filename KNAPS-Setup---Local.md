@@ -14,6 +14,8 @@ sudo apt install -y git build-essential libmysqlclient-dev libssl-dev libffi-dev
 
 pip install -r requirements_dev.txt
 
+pip install mysqlclient
+
 ## Database
 
 ### Install
@@ -21,8 +23,6 @@ pip install -r requirements_dev.txt
 sudo apt-get update
 
 sudo apt-get install mysql-server
-
-pip install mysqlclient
 
 ### Set The Password
 
