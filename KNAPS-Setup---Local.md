@@ -40,6 +40,28 @@ mysql -u root -p
 
 It should enter with new password
 
+Open /etc/mysql/my.cnf
+
+Add:
+
+[mysqld]
+
+max_allowed_packet=256M
+
+default-time-zone='+00:00'
+
+collation-server=utf8_general_ci
+
+character-set-server=utf8
+
+default-storage-engine=INNODB
+
+sql_mode=NO_ENGINE_SUBSTITUTION,STRICT_TRANS_TABLES
+
+Then run this in bash:
+
+mysql_tzinfo_to_sql /usr/share/zoneinfo | mysql -u root -p'N0F0r3!gnK3y$' mysql
+
 ### Load The KNAPS DB
 
 Get db from AWS
