@@ -54,7 +54,17 @@ exit
 
 mysql -uroot -p'pwhere' knaps < ../xxx.sql
 
+##Pycharm Run Config
 
+Host: localhost, port 8000
+
+Add Options: --settings config.settings.local
+
+Run Broswer: http://127.0.0.1:8000
+
+Python interperator: 3.7.5
+
+Working dir: set it to project root
 
 
 
