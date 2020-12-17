@@ -44,7 +44,13 @@ Get db from AWS
 
 TAR to SQL
 
-tar xf xxx.tar.gz
+tar -xvzf xxx.tar.gz
+
+mysql -uroot -p'N0F0r3!gnK3y$'
+
+create database knaps;
+
+exit
 
 mysql -uroot -p'N0F0r3!gnK3y$' knaps < ../xxx.sql
 
