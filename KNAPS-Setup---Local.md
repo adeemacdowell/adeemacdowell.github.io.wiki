@@ -1,3 +1,7 @@
+#KNAPS Setup Local
+
+Ref: https://confluence.knaps.io/display/DEV/Linux+Server+Setup
+
 ## Setup PYENV
 
 Install python 3.7.5 using pyenv
