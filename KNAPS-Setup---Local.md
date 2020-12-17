@@ -1,5 +1,3 @@
-#KNAPS Setup Local
-
 Ref: https://confluence.knaps.io/display/DEV/Linux+Server+Setup
 
 ## Setup PYENV
