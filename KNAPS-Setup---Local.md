@@ -16,9 +16,13 @@ pip install -r requirements_dev.txt
 
 # Database
 
+## Install
+
 sudo apt-get update
 
 sudo apt-get install mysql-server
+
+## Set The Password
 
 sudo mysql_secure_installation
 
@@ -33,6 +37,9 @@ exit
 mysql -u root -p
 
 It should enter with new password
+
+## Load The KNAPS DB
+
 Get db from AWS
 
 TAR to SQL
