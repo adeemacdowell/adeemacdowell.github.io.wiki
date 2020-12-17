@@ -46,13 +46,13 @@ TAR to SQL
 
 tar -xvzf xxx.tar.gz
 
-mysql -uroot -p'N0F0r3!gnK3y$'
+mysql -uroot -p'pwhere'
 
 create database knaps;
 
 exit
 
-mysql -uroot -p'N0F0r3!gnK3y$' knaps < ../xxx.sql
+mysql -uroot -p'pwhere' knaps < ../xxx.sql
 
 
 
