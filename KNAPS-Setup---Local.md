@@ -62,7 +62,7 @@ Host: localhost, port 8000
 
 Add Options: --settings config.settings.local
 
-Run Broswer: http://127.0.0.1:8000
+Run Browser: http://127.0.0.1:8000
 
 Python interperator: 3.7.5
 
