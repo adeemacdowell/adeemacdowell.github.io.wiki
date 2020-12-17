@@ -8,4 +8,12 @@ cd knaps
 
 pyenv local knaps
 
+# Install dependencies in VENV
+
+sudo apt install -y git build-essential libmysqlclient-dev libssl-dev libffi-dev python3-dev python-dev libcurl4-openssl-dev libtiff5-dev libjpeg8-dev zlib1g-dev libfreetype6-dev liblcms2-dev libwebp-dev tcl8.6-dev tk8.6-dev python-tk xvfb libxrender1 libfontconfig1 language-pack-en-base
+
+pip install -r requirements_dev.txt
+
+
+
 
