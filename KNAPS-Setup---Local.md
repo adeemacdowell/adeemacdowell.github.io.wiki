@@ -96,5 +96,14 @@ Working dir: set it to project root
 
 Usual setup
 
+## Celery (ubuntu)
+
+sudo apt install rabbitmq-server
+
+To start a celery worker you can run:
+
+celery worker -A knaps -l info
+
+
 
 
