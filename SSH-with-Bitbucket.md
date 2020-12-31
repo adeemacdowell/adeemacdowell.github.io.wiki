@@ -8,8 +8,11 @@ ssh-keygen
 ### Check if exists
 ls (should be 2 keys there)
 
+### Add the key to local ssh-agent
+ssh-add ~/.ssh/<private_key_file>
+
 ### Add the public key to Bitbucket
-Personal settings
+Personal settings (copy paste)
 
 ### Check if it worked
 ssh -T git@bitbucket.org
