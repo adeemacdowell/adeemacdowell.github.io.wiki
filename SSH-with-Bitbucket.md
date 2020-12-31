@@ -18,7 +18,7 @@ Personal settings (copy paste)
 ssh -T git@bitbucket.org
 
 ### Change the remote URL to your repository
-cd <project path here>
+cd project/path/here
 
 git remote -v (should show the http urls)
 
