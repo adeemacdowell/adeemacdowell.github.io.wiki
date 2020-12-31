@@ -18,6 +18,8 @@ Personal settings (copy paste)
 ssh -T git@bitbucket.org
 
 ### Change the remote URL to your repository
+cd <project path here>
+
 git remote -v (should show the http urls)
 
 git remote set-url origin git@bitbucket.org:tutorials/tutorials.git (get this from clone section of bitucket)
