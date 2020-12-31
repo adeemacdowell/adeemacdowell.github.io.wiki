@@ -1,3 +1,6 @@
+https://support.atlassian.com/bitbucket-cloud/docs/set-up-an-ssh-key/#-Set-up-SSH-on-macOS-Linux
+
+cd ~/.ssh
 
 ### Create the key
 ssh-keygen
