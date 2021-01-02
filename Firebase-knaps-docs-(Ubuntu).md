@@ -16,12 +16,6 @@ pyenv virtualenv 3.7.5 knaps-docs
 
 pyenv local knaps-docs
 
-# Refresh
-
-If the dev link expires:
-
-Log into firebase and go to the knaps-help app and go to hosting, you'll see the link to the beta preview site
-
 # SETUP
 Go into project dir
 
@@ -38,3 +32,10 @@ firebase hosting:channel:deploy preview
 mkdocs build 
 
 firebase hosting:channel:deploy preview
+
+
+# Refresh
+
+If the dev link expires:
+
+Log into firebase and go to the knaps-help app and go to hosting, you'll see the link to the beta preview site
