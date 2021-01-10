@@ -1,14 +1,13 @@
-#Cron File
+# Cron File
 
 $ crontab -e
 
 Insert:
 
-SHELL=/bin/bash
-
+`SHELL=/bin/bash`
 `* * * * * bash /home/adee/dev/authweb2/scripts/crons/daily.sh`
 
-#SH file
+# SH file
 
 `#!/bin/bash`
 `cd /home/adee/dev/authweb2`
