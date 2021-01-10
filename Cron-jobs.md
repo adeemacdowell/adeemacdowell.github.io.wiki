@@ -2,8 +2,6 @@
 
 `crontab -e`
 
-Insert:
-
 `SHELL=/bin/bash`
 
 `* * * * * bash /home/adee/dev/authweb2/scripts/crons/daily.sh`
