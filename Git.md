@@ -56,5 +56,11 @@ DELETE all untracked files == git clean -df
 
 git prune
 
+-----------------------------
+# Delete untracked branches
+
+git fetch --prune
+
+Updates all the remote refs on your local machine
 
 
