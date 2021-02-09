@@ -9,6 +9,7 @@ It is related to the [{{ config.title_till_balance}}](../../guides/tills.md) gui
 
 
 `  <li>`
+
       <a href="{% settings_value "KNAPS_HELP_URL" %}/xxx"
          target="_blank"
       >
