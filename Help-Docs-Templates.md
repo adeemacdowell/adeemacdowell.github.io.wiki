@@ -8,7 +8,7 @@ It is related to the [{{ config.title_till_balance}}](../../guides/tills.md) gui
 ***
 
 
-  <li>
+`  <li>`
 
       <a href="{% settings_value "KNAPS_HELP_URL" %}/xxx"
 
@@ -20,7 +20,7 @@ It is related to the [{{ config.title_till_balance}}](../../guides/tills.md) gui
 
       </a>
 
-  </li>
+`  </li>`
 
 ***
 
