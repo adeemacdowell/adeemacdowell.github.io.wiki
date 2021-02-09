@@ -13,6 +13,7 @@ It is related to the [{{ config.title_till_balance}}](../../guides/tills.md) gui
   </li>
   
 `markdown_extensions:`
+
   `- footnotes`
 
 Lorem ipsum[^1]
