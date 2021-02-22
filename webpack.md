@@ -22,3 +22,5 @@ update:
 	+ local webpack.modules.js
 
 $npm run build
+
+$npm start
