@@ -1,4 +1,4 @@
-#Setup
+# Setup
 
 Pycharm
 
@@ -6,13 +6,13 @@ Settings>Lang and framework>Django>don't use django test runner == True
 
 Tools>Python integrated tools>default test runner>pytest
 
-#Debugging
+# Debugging
 
 Open the test.py
 
 Alt>R then "pytest in xxx.py"
 
-#Others
+# Others
 
  Adam Parkin - [https://www.youtube.com/channel/UCRjnjPqSWVn2e0EQxQlZEzw/videos](https://www.youtube.com/channel/UCRjnjPqSWVn2e0EQxQlZEzw/videos)
 
