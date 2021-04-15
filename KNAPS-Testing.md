@@ -26,3 +26,10 @@
 5. Claim autocreated at store level
 6. Build claims at HO
 7. Approve the claim
+
+## Catalogues
+
+1. Create catalogue
+2. Upload catalogue
+3. Create product tickets from catalogue
+4. Catalogue reports
