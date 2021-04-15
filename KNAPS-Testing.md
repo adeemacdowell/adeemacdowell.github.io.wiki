@@ -33,3 +33,9 @@
 2. Upload catalogue
 3. Create product tickets from catalogue
 4. Catalogue reports
+
+## Others
+
+1. Reports
+2. Test the celery processes like uploading products and deals as well
+
