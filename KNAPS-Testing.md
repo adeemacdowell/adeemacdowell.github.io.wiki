@@ -10,6 +10,13 @@
 8. Remittance
 9. Reconciliation
 
+## Show Stoppers
+
+1. Sales
+2. Customer Accounts
+3. Sale Returns
+4. Purchase Orders
+
 ## Claims
 
 1. Create new brand and product
