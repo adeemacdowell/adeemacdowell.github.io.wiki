@@ -1,3 +1,15 @@
+## Basic Ordering
+
+1. Create new store
+2. OTB
+3. Purchase Order
+4. HO Invoice
+5. Store Invoice
+6. Goods In
+7. Chargeout
+8. Remittance
+9. Reconciliation
+
 ## Claims
 
 1. Create new brand and product
