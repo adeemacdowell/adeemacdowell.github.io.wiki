@@ -1,37 +1,51 @@
-# pyenv
+## Install Instructions
+
 https://realpython.com/intro-to-pyenv/
 
-## Install Instructions
 sudo apt-get update
-### dependancies
-sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl
-### install pyenv
+
+**dependencies**
+
+sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev 
+libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl
+
+**install pyenv**
+
 curl https://pyenv.run | bash
-### add to PATH
+
+**add to PATH**
+
 echo $PATH (see the path)
-### Load pyenv automatically by adding the following to ~/.bashrc:
+
+**Load pyenv automatically by adding the following to ~/.bashrc:**
+
 export PATH="/home/adee/.pyenv/bin:$PATH"
 
 eval "$(pyenv init -)"
 
 eval "$(pyenv virtualenv-init -)"
 
-### open and close terminal
+**open and close terminal**
+
 echo $PATH (see pyenv at start of path)
-### see versions
+
+**see versions**
+
 pyenv versions (lists the system version)
-### install another version
+
+**install another version**
+
 pyenv install 3.7.2
 
 pyenv versions (see 2nd ver listed)
 
-### make the new ver the system ver
+**make the new ver the system ver**
+
 pyenv global 3.7.2
 
 pyenv versions (see the * next to the new one)
 
-
-## Commands
+## Basic Commands
 
 pyenv versions (show all versions of python available)
 
@@ -133,21 +147,31 @@ which
 
 ## Pyenv and pycharm
 
-### pyenv
+**from inside the new venv:**
 
-mkdir knaps
+pip install pip-tools
 
-pyenv virtualenv 3.7.5 knaps
+pip-sync requirements_core.txt requirements_dev.txt
 
-cd knaps
+**Install the new python version**
 
-pyenv local knaps
+$ pyenv install 3.9.9
 
-### In pycharm go to project interperator
+$ deactivate
 
-New -> WSL
+**Create a new venv**
 
-Add path
+$ pyenv virtualenv 3.9.9 venv399
 
-/home/adee/.pyenv/versions/knaps/bin/python
+**Make sure it created, look here**
+
+usr/adee/.pyenv/versions
+
+**In pycharm, create a new venv and point the 'base interperator' to python in the new venv:**
+
+usr/adee/.pyenv/versions/venv399/bin/python38
+
+Make sure the venv in pycharm is named the same as the new venv
+
+Switch to the new venv and run pip freeze
 
