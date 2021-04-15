@@ -1,4 +1,4 @@
-##Claims
+## Claims
 
 1. Create new brand and product
 2. Set sell thru for the product
