@@ -6,7 +6,7 @@ celery -A knaps worker -l warning
 
 # Redis
 
-Install redis-server, it should install rabbitmq for you too
+Install redis-server
 
 sudo apt-get install redis-server
 
