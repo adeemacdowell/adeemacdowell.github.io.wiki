@@ -6,17 +6,17 @@ celery -A knaps worker -l warning
 
 # Rabbitmq and Redis-server
 
-#uninstall redis-server
+## uninstall redis-server
 
 sudo apt-get purge --auto-remove redis-server
 
-#uninstall rabbitmq
+## uninstall rabbitmq
 
 sudo apt-get remove --auto-remove rabbitmq-server
 
 sudo apt-get purge --auto-remove rabbitmq-server
 
-#install rabbitmq-server
+## install rabbitmq-server
 
 sudo apt install rabbitmq-server
 
@@ -24,7 +24,7 @@ https://stackoverflow.com/questions/23106813/error-with-rabbit-mq-server #make s
 
 sudo rabbitmq-server start
 
-#confirm it installed
+## confirm it installed
 
 systemctl is-enabled rabbitmq-server.service 
 
@@ -32,7 +32,7 @@ systemctl is-enabled rabbitmq-server.service
 
 sudo systemctl enable rabbitmq-server
 
-#install redis-server
+## install redis-server
 
 sudo apt install redis-server
 
