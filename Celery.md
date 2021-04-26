@@ -4,7 +4,7 @@ purge --queues celery-knaps-dev --force %% celery -A knaps worker -l warning
 
 celery -A knaps worker -l warning
 
-# Redis
+# Rabbitmq and Redis-server
 
 #uninstall redis-server
 
@@ -20,7 +20,9 @@ sudo apt-get purge --auto-remove rabbitmq-server
 
 sudo apt install rabbitmq-server
 
-https://stackoverflow.com/questions/23106813/error-with-rabbit-mq-server
+https://stackoverflow.com/questions/23106813/error-with-rabbit-mq-server #make sure hostname or ip address in the hosts file match
+
+sudo rabbitmq-server start
 
 #confirm it installed
 
