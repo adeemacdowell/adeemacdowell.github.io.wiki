@@ -6,7 +6,7 @@ celery -A knaps worker -l warning
 
 # Redis
 
-install redis-server
+sudo apt-get install redis-server
 
 $ redis-cli
 
