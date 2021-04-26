@@ -151,7 +151,7 @@ which
 
 pip install pip-tools
 
-pip-sync requirements_core.txt requirements_dev.txt
+pip-sync requirements/core.txt requirements/dev.txt
 
 **Install the new python version**
 
