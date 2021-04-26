@@ -34,6 +34,10 @@ sudo systemctl enable rabbitmq-server
 
 ## install redis-server
 
+sudo apt-get update
+
+sudo apt-get -y upgrade
+
 sudo apt install redis-server
 
 redis-server -v
