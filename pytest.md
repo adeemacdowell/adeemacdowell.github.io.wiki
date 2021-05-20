@@ -122,3 +122,10 @@ pytest --resultlog=path
 ### ----------mysql tests-----------------
 
 pytest -s -q -x --failed-first --ds=config.settings.test_with_mysql
+
+### Others
+
+pytest -q --failed-first 
+
+pytest -s -q -x --failed-first --ds=config.settings.test_with_mysql
+
