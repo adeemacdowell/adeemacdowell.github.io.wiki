@@ -127,5 +127,10 @@ pytest -s -q -x --failed-first --ds=config.settings.test_with_mysql
 
 pytest -q --failed-first 
 
+pytest -s -q -x --failed-first
+
 pytest -s -q -x --failed-first --ds=config.settings.test_with_mysql
+
+pytest -s -q -x --failed-first C:\Dev\knaps\knaps\purchasing\tillbalance\tests\views\test_update_payment_details.py
+
 
