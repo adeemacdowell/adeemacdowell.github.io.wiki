@@ -13,6 +13,7 @@ ssh-add ~/.ssh/<private_key_file>
 
 ### Add the public key to Bitbucket
 Personal settings (copy paste)
+Note: for Knaps - copy the .pub file to a dir then send file to admin
 
 ### Check if it worked
 ssh -T git@bitbucket.org
