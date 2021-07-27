@@ -24,3 +24,5 @@ update:
 $npm run build
 
 $npm start
+
+$npm run module --mod=modulename
