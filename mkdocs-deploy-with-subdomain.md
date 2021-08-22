@@ -57,3 +57,6 @@ $mkdocs gh-deploy
 There should be a link to the online docs in the terminal results
 
 Hit the link, notice the site loads with changes to index.html
+
+
+https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
