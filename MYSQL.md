@@ -1,14 +1,14 @@
 ## Commands
 
-mysqldump -uroot -pN0F0r3!gnK3y$ knaps > knapslocalwithnewmigrations.sql
+mysqldump -uroot -p'N0F0r3!gnK3y$' knaps > knapslocalwithnewmigrations.sql
 
-mysqldump -uroot -pN0F0r3!gnK3y$ authweb > ../authweb.sql
+mysqldump -uroot -p'N0F0r3!gnK3y$' authweb > ../authweb.sql
 
 mysqldump -uroot -p'N0F0r3!gnK3y$' knaps > ../sandbox.sql
 
-mysql -uroot -pN0F0r3!gnK3y$ authweb < ../2019.12.08-08.38.41.sql
+mysql -uroot -p'N0F0r3!gnK3y$' authweb < ../2019.12.08-08.38.41.sql
 
-mysql -uroot -pN0F0r3!gnK3y$ knaps < ../20200401_backup.sql
+mysql -uroot -p'N0F0r3!gnK3y$' knaps < ../20200401_backup.sql
 
 mysql -uroot -p'N0F0r3!gnK3y$' authweb < ../2019.12.07-13.57.21.sql
 
