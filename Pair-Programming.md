@@ -7,8 +7,8 @@
 5. If the driver does everything correctly, does the navigator need to do anything but give encouragement? 
 6. If both the driver and navigator are stuck:
 - Stop the car
--Talk it through as a team or individually (can switch share screen to navigators pc)
--After resolved switch bak to driver screen and start the car again
+- Talk it through as a team or individually (can switch share screen to navigators pc)
+- After resolved switch bak to driver screen and start the car again
 7. Rinse and repeat
 
 ## (2) If the driver doesn't know the way:
