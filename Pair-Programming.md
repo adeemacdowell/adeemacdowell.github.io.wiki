@@ -22,7 +22,7 @@
 - Better ways?
 - What to do next time?
 
-	
+## Others
 If you are the more experienced coder in a pair, make sure to be in the navigator's seat most of the time. 
 Give the driver space to figure things out - it's sometimes just a matter of waiting a little bit until you hit that next wall together, instead of pointing it out beforehand. (see 1.4 above)
 
