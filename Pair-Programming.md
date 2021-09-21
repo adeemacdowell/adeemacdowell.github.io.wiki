@@ -16,7 +16,7 @@
 2. Teach
 3. Help the driver to get to a position where they know the way (1 above)
 
-*Have a retrospective at end of session
+## Have a retrospective at end of session
 - Did we switch enough?
 - Did we take enough breaks?
 - Better ways?
