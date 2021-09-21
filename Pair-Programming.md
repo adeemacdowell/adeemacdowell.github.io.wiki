@@ -24,7 +24,7 @@
 
 	
 If you are the more experienced coder in a pair, make sure to be in the navigator's seat most of the time. 
-Give the driver space to figure things out - it's sometimes just a matter of waiting a little bit until you hit that next wall together, instead of pointing it out beforehand. (see 1d below)
+Give the driver space to figure things out - it's sometimes just a matter of waiting a little bit until you hit that next wall together, instead of pointing it out beforehand. (see 1.4 above)
 
 Park next steps, potential obstacles and ideas on sticky notes and discuss them after the tiny goal is done, so as not to interrupt the driver's flow.
 
