@@ -22,6 +22,9 @@ dates in csv
 `required_date: moment.tz(row.required_date, this.service.timezone).format('YYYY-MM-DD'),
 `
 
+`delete row.$$hashKey;
+`
+
 mixin
 
 `clearFilter()
