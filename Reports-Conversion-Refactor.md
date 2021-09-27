@@ -15,6 +15,12 @@ remove totals from filter_queryset()
 `get_content_type
 `
 
+Class based views
+
+`@method_decorator(decorators, name="dispatch")`
+`class ReportTotals(generic_report_views.ReportTotals):`
+
+
 ## Front end
 
 dates in csv
