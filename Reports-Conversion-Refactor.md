@@ -18,6 +18,7 @@ remove totals from filter_queryset()
 Class based views
 
 `@method_decorator(decorators, name="dispatch")`
+
 `class ReportTotals(generic_report_views.ReportTotals):`
 
 
