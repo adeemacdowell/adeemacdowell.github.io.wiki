@@ -21,6 +21,7 @@ Class based views
 
 `class ReportTotals(generic_report_views.ReportTotals):`
 
+Use .values() from the queryset, also .prefetch()
 
 ## Front end
 
@@ -50,4 +51,4 @@ Use the alias ReportClasses/report-controller.class
 `<td>[[ line.order_placed | datetz:"dd MMM yyyy" : timezone ]]</td>
 `
 
-Use .values() from the queryset, also .prefetch()
+
