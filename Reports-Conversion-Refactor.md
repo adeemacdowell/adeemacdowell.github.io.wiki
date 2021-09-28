@@ -49,3 +49,5 @@ Use the alias ReportClasses/report-controller.class
 
 `<td>[[ line.order_placed | datetz:"dd MMM yyyy" : timezone ]]</td>
 `
+
+Use .values() from the queryset, also .prefetch()
