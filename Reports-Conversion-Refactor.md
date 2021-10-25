@@ -33,7 +33,7 @@ dates in csv
 `delete row.$$hashKey;
 `
 
-mixin
+mixin - is it using the super functions
 
 `clearFilter()
 `
