@@ -27,3 +27,7 @@ git remote set-url origin git@bitbucket.org:tutorials/tutorials.git (get this fr
 
 git remote -v (should show the ssh urls)
 
+#New Style with App Passwords
+
+IF you already cloned repository, use this git remote set-url origin https://USERNAME:APP_PASSWORD@bitbucket.org/OWNER/REPO.git
+
