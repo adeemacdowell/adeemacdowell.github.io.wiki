@@ -13,7 +13,7 @@ libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl
 
 curl https://pyenv.run | bash
 
-**add to PATH**
+**Preview your PATH**
 
 echo $PATH (see the path)
 
