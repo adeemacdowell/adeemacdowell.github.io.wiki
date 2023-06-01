@@ -2,7 +2,8 @@
 
 If you already cloned repository, use this git remote set-url origin https://USERNAME:APP_PASSWORD@bitbucket.org/OWNER/REPO.git
 
-## SSH
+## Old Style with SSH
+
 https://support.atlassian.com/bitbucket-cloud/docs/set-up-an-ssh-key/#-Set-up-SSH-on-macOS-Linux
 
 cd ~/.ssh
