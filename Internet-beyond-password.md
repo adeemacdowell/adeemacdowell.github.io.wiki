@@ -1,2 +1,0 @@
-rukhsan
-wdn99d2y7ghn
