@@ -1,6 +1,12 @@
-# SSH Terminal 
+# Via Ubuntu
 
-## SSH Configurations
+Use Snowflake to connect to EC2
+
+# Via Pycharm
+
+## SSH Terminal 
+
+### SSH Configurations
 
 Go to Settings > Tools > 'SSH Configurations'
 
@@ -12,17 +18,17 @@ Username = ubuntu
 
 Auth Type = Key pair (putty)
 
-## SSH Terminal
+### SSH Terminal
 
 Go to Settings > Tools > SSH Terminal
 
 Select the ssh config and hit ok
 
-## Start an SSH Session
+### Start an SSH Session
 
 Tool > Start SSH session
 
-# SSH Database Connection
+## SSH Database Connection
 
 Create a new Data Source (Mysql)
 
