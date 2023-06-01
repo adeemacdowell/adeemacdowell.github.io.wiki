@@ -1,3 +1,5 @@
+# SSH Terminal 
+
 ## SSH Configurations
 
 Go to Settings > Tools > 'SSH Configurations'
@@ -19,3 +21,23 @@ Select the ssh config and hit ok
 ## Start an SSH Session
 
 Tool > Start SSH session
+
+# SSH Database Connection
+
+Create a new Data Source (Mysql)
+
+Go to the SSH/SSL tab
+
+Use SSH tunnel
+
+Select the configuration that we created above
+
+Hit apply
+
+In the General tab, fill the inputs as per usual
+
+Hit apply
+
+
+
+
