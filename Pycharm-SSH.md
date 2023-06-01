@@ -1,19 +1,21 @@
-## Settings
+## SSH Configurations
 
-SSH Configurations (menu item)
+Go to Settings > Tools > 'SSH Configurations'
 
-Port 22
+Set Port = 22
 
-Key pair
+Host = EC2 ip
 
 Username = ubuntu
 
-## Terminal
+Auth Type = Key pair (putty)
 
-SSH Terminal (menu item)
+## SSH Terminal
 
-Select the ssh config
+Go to Settings > Tools > SSH Terminal
 
-## Start Session
+Select the ssh config and hit ok
+
+## Start an SSH Session
 
 Tool > Start SSH session
