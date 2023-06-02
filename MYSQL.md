@@ -19,3 +19,5 @@ tar xf 20200401_backup.tar.gz
 ## SQL to TAR
 
 tar -czvf 20191202_backup(1).tar.gz knaps.sql
+
+438Authweb3HHBB$%#
